@@ -1,0 +1,118 @@
+body {
+    font-family: Poppins, sans-serif;
+    background: #eef0f5;
+    /* softer grey background */
+    margin: 0;
+    padding: 0;
+    color: #333;
+    /* improved contrast */
+    text-align: center;
+}
+
+/* Header */
+header {
+    background: #1b1f3b;
+    /* deep navy instead of pure black */
+    color: white;
+    padding: 40px;
+}
+
+nav a {
+    color: #dfe4ff;
+    /* soft link color */
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #8ab4ff;
+    /* subtle hover */
+}
+
+/* Main container */
+.container {
+    width: 80%;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* List items (Modules) */
+.modules li {
+    text-align: left;
+    padding: 10px;
+    font-size: 1.1em;
+    color: #444;
+}
+
+/* Authentication box */
+.auth-box {
+    width: 300px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* Inputs & Buttons */
+input,
+button {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #c7ccd8;
+    font-size: 1em;
+}
+
+/* Button styling */
+button {
+    background: #1b1f3b;
+    /* same deep navy as header */
+    color: white;
+    border: none;
+    font-weight: 600;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2d346b;
+    /* lighter navy hover */
+}
+
+/* Event Items */
+.event-item {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.event-item h3 {
+    margin: 0 0 5px 0;
+    color: #1b1f3b;
+}
+
+.event-item p {
+    margin: 0 0 10px 0;
+    color: #666;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+.actions button {
+    width: auto;
+    padding: 8px 15px;
+    margin: 0;
+    font-size: 0.9em;
+}
